@@ -1,0 +1,8 @@
+{
+  "name": "chat-ia-busca",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Chat com IA e pesquisa na web, com respostas em tempo real",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
